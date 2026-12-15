@@ -9,9 +9,9 @@
 |---|---|
 | **Room** | [Who's Home?](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) |
 | **Event** | Advent of Cyber 2026 (Day 1 of 24) |
-| **Date completed** | `[DD Month 2026]` |
+| **Date completed** | 11/12/2026 |
 | **Difficulty** | Easy |
-| **Time taken** | `[e.g. 35 minutes]` |
+| **Time taken** | 35 minutes |
 | **Topics** | Operating systems, user accounts, privilege levels, Windows event logs |
 | **Tools used** | Local Users and Groups, Event Viewer |
 
