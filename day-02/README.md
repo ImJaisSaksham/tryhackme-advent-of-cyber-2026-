@@ -9,9 +9,9 @@
 |---|---|
 | **Room** | Key Under the Mat (Advent of Cyber 2026, Day 2) |
 | **Event** | Advent of Cyber 2026 (Day 2 of 24) |
-| **Date completed** | `[DD Month 2026]` |
+| **Date completed** | 12/12/2026 |
 | **Difficulty** | Easy |
-| **Time taken** | `[e.g. 40 minutes]` |
+| **Time taken** |  40 minutes |
 | **Topics** | Weak vs strong passwords, attacker techniques, password managers, multi-factor authentication |
 | **Tools used** | PassSec (in-browser challenge app), PassVault (password manager simulation) |
 
